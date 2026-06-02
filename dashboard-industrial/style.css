@@ -1,0 +1,131 @@
+body {
+    background-color: #1e222b;
+    color: #e1e4ea;
+    font-family: 'Courier New', Courier, monospace; 
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.scada-container {
+    width: 100%;
+    max-width: 800px;
+    background: #282c34;
+    border: 2px solid #3f4451;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+header {
+    text-align: center;
+    border-bottom: 2px solid #4b5263;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+}
+
+header h1 {
+    color: #4ba3ff;
+    margin: 0;
+    font-size: 24px;
+}
+
+header p {
+    margin: 5px 0 0 0;
+    font-size: 12px;
+    color: #abb2bf;
+}
+
+.panel-section {
+    background: #21252b;
+    border: 1px solid #3e4451;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
+
+h2 {
+    font-size: 16px;
+    margin-top: 0;
+    color: #4ba3ff;
+    border-left: 4px solid #4ba3ff;
+    padding-left: 8px;
+}
+
+input, select, button {
+    background: #282c34;
+    border: 1px solid #4b5263;
+    color: #fff;
+    padding: 10px;
+    font-family: inherit;
+    font-size: 14px;
+    border-radius: 4px;
+}
+
+button {
+    background: #4ba3ff;
+    color: #1e222b;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #61afef;
+}
+
+.error-msg { color: #e06c75; font-weight: bold; }
+.success-msg { color: #98c379; font-weight: bold; }
+
+.disabled-panel {
+    opacity: 0.2;
+    pointer-events: none;
+    user-select: none;
+}
+
+.status-display, .sensor-display {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.sensor-display {
+    font-size: 48px;
+    text-align: center;
+    background: #15181f;
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px dashed #3e4451;
+}
+
+.status-msg {
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.normal { color: #98c379; }
+.alerta { color: #d19a66; }
+.perigo { color: #e06c75; font-weight: bold; text-transform: uppercase; animation: piscar 1s infinite; }
+
+.emergency-section {
+    text-align: center;
+    border: 1px solid #e06c75;
+}
+
+#btn-emergencia {
+    background: #e06c75;
+    color: #fff;
+    width: 100%;
+    font-size: 16px;
+    padding: 15px;
+}
+
+#btn-emergencia:hover {
+    background: #be5046;
+}
+
+@keyframes piscar {
+    50% { opacity: 0.5; }
+}

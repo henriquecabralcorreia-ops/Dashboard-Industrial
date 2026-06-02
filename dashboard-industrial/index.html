@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Industrial SCADA - Indústria 4.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="scada-container">
+        <header>
+            <h1>SISTEMA SCADA - PAINEL DE CONTROLE</h1>
+            <p>SENAI "Engº Octávio Marcondes Ferraz"</p>
+        </header>
+
+        <section id="login-section" class="panel-section">
+            <h2>Autenticação do Operador</h2>
+            <div class="input-group">
+                <input type="text" id="operador-nome" placeholder="Digite seu nome completo">
+                <button onclick="validarAcesso()">Entrar no Sistema</button>
+            </div>
+            <p id="login-msg"></p>
+        </section>
+
+        <main id="main-panel" class="disabled-panel">
+            
+            <section class="panel-section">
+                <h2>Controle de Equipamentos</h2>
+                <label for="select-maquinas">Selecione a Máquina:</label>
+                <select id="select-maquinas" onchange="atualizarStatusMaquina()">
+                    </select>
+                <div class="status-display">
+                    Status: <span id="maquina-status">Aguardando seleção...</span>
+                </div>
+            </section>
+
+            <section class="panel-section">
+                <h2>Sensor Térmico em Tempo Real</h2>
+                <div class="sensor-display">
+                    <span id="temp-valor">0</span>°C
+                </div>
+                <div id="sensor-status" class="status-msg">Aguardando leitura...</div>
+            </section>
+
+            <section class="panel-section emergency-section">
+                <button id="btn-emergencia" onclick="paradaManual()">PARADA DE EMERGÊNCIA MANUAL</button>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
